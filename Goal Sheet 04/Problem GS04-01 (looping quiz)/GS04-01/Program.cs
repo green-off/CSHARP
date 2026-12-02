@@ -1,8 +1,8 @@
 ﻿/*  Author: Alex
     Project: GS04-01
     Filename: Program.cs
-    Purpose:
-    Psuedocode:
+    Purpose: Science quiz that uses while loops to repeat questions until the user gets it right.
+    Psuedocode: While loop that repeats the questions until they get it right, and a while loop that repeats the quiz until they say no.
 */
 
 namespace GS04_01;
