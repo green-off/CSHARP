@@ -15,12 +15,13 @@ class Program
         int wins = 0;
         int losses = 0;
         Random rnd = new Random();
-        string computerChoice = rnd.Next("rock", "paper", "scissors");
+        string[] choices = { "Rock", "Paper", "Scissors" };
+        string computerChoice = choices[rnd.Next(choices.Length)];
         Console.WriteLine("Welcome to Rock, Paper, Scissors! \nWhat is your choice? (R)ock, (P)aper, or (S)cissors?");
         string userChoice = Console.ReadLine().ToUpper();
         if (userChoice == "R" || userChoice == "P" || userChoice == "S")
         {
-        
+            Console.WriteLine("I choose " + computerChoice + "!");
         }
         else
         {
